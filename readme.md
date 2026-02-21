@@ -15,8 +15,7 @@ This project studies **how people feel about DigiBox at MRT Line-6** and what ch
 
 ## What DigiBox is (context)
 DigiBox is planned/implemented as a **smart delivery locker system at MRT-6 metro stations**. Users receive an OTP and can collect their ordered items from the locker when convenient. 
-Recent reporting also notes that DigiBox operations have started at MRT Line-6 stations in Dhaka. :contentReference[oaicite:2]{index=2}
-
+Recent reporting also notes that DigiBox operations have started at MRT Line-6 stations in Dhaka. 
 ---
 
 ## What I’m planning to do
