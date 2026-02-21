@@ -1,7 +1,7 @@
-# 🚇 DigiBox Smart Locker at Dhaka Metro (MRT Line-6) — Public Acceptance Study
+# 🚇 DigiBox Smart Locker at Dhaka Metro (MRT Line-6) - Public Acceptance Study
 
 ## Why this project exists (problem statement)
-Dhaka Metro Rail (MRT Line-6) stations have introduced **DigiBox smart lockers** so people can **collect online orders from the metro station at a time that suits them**, using an OTP on their phone — without needing a delivery person to be present. 
+Dhaka Metro Rail (MRT Line-6) stations have introduced **DigiBox smart lockers** so people can **collect online orders from the metro station at a time that suits them**, using an OTP on their phone - without needing a delivery person to be present. 
 
 This is a promising idea, but adoption depends on whether people:
 - understand what the lockers are for,
