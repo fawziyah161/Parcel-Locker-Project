@@ -33,7 +33,7 @@ print(fits)
 # 6) Pick best by lowest BIC (change to AIC if you prefer)
 best_idx <- which.min(fits$BIC)
 best <- models[[best_idx]]
-cat("Selected classes:", best$nclass, "\n")
+cat("Selected classes:", ks[best_idx], "\n")
 
 # 7) Inspect results
 best$P          # class proportions
